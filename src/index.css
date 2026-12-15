@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #FDFBF7;
+  color: #2C1810;
+}
+
+.font-serif-luxury {
+  font-family: 'Playfair Display', serif;
+}
